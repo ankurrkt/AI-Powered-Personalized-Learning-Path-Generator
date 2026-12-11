@@ -1,4 +1,4 @@
-# SIH25199 — Automated Learning Planner
+# AI-Powered Personalized Learning Path Generator
 
 The learner workflow is focused on planning and completing a course: describe a learning goal, receive a source-grounded staged syllabus, study curated website and YouTube resources, pass an in-site assessment for each stage, and review detailed results before continuing.
 

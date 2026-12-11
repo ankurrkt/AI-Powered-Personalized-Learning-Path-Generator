@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/instance/*.db
+backend/instance/*.db-journal
+backend/instance/*.db-shm
+backend/instance/*.db-wal
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/tsconfig.*.tsbuildinfo
+
+# Local configuration and tool caches
+.env
+backend/.env
+backend/.env.*
+!backend/.env.example
+.uv-cache/

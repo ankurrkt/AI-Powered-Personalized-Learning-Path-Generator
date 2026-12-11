@@ -1,0 +1,10 @@
+.journey-quick-start{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1.15fr);align-items:center;gap:14px 28px;margin:26px 0;padding:24px}
+.journey-quick-start h2{margin:8px 0 6px;font-size:1.28rem}
+.journey-quick-start p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.6}
+.journey-quick-start form{display:flex;gap:10px}
+.journey-quick-start .form-input{min-width:0;flex:1}
+.journey-quick-start form .button{flex-shrink:0}
+.journey-quick-start>small{grid-column:1/-1;color:var(--muted);line-height:1.5}
+.journey-alert{grid-column:1/-1;margin:0}
+@media(max-width:850px){.journey-quick-start{grid-template-columns:1fr}.journey-quick-start>small{grid-column:auto}}
+@media(max-width:580px){.journey-quick-start form{flex-direction:column}.journey-quick-start form .button{justify-content:center}}

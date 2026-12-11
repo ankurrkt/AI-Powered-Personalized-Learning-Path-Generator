@@ -1,0 +1,1606 @@
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  color: #171717;
+  background: #f7f7f5;
+  --bg: #f7f7f5;
+  --sidebar: #111;
+  --panel: #fff;
+  --panel-soft: #f2f2f0;
+  --border: #dededb;
+  --text: #171717;
+  --muted: #5f5f5c;
+  --faint: #777773;
+  --accent: #171717;
+  --accent-2: #686865;
+  --font-display: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #f2f2f0;
+  background: #111;
+  --bg: #111;
+  --sidebar: #090909;
+  --panel: #191919;
+  --panel-soft: #222;
+  --border: #373737;
+  --text: #f2f2f0;
+  --muted: #b7b7b2;
+  --faint: #92928d;
+  --accent: #f2f2f0;
+  --accent-2: #b7b7b2;
+}
+
+html {
+  font-size: 16px;
+  background: var(--bg);
+}
+
+body {
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--text);
+  letter-spacing: -.025em;
+}
+
+p {
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.sidebar {
+  width: 220px;
+  padding: 24px 14px 14px;
+  border-color: #333;
+  background: var(--sidebar);
+  color: #f4f4f2;
+}
+
+.brand {
+  gap: 11px;
+  padding: 0 8px;
+  color: #f4f4f2;
+  font-size: 24px;
+  letter-spacing: -.06em;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+  box-shadow: none;
+}
+
+.brand-dot {
+  color: #c8c8c4;
+}
+
+.muted-icon {
+  color: #b4b4af;
+  font-size: 11px;
+}
+
+.side-nav {
+  gap: 5px;
+  margin-top: 28px;
+}
+
+.nav-link {
+  min-height: 43px;
+  border-radius: 6px;
+  color: #c8c8c4;
+  font-size: 14px;
+}
+
+.nav-link:hover {
+  background: #252525;
+  color: #fff;
+}
+
+.nav-link.active {
+  background: #303030;
+  box-shadow: inset 2px 0 #fff;
+  color: #fff;
+}
+
+.nav-badge {
+  color: #bbb;
+}
+
+.sidebar-note {
+  border-color: #393939;
+  border-radius: 7px;
+  background: #1b1b1b;
+}
+
+.sidebar-note > b {
+  color: #f4f4f2;
+  font-size: 13px;
+}
+
+.sidebar-note p {
+  color: #c0c0bc;
+  font-size: 12px;
+}
+
+.note-link,
+.text-link {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.main-area {
+  margin-left: 220px;
+  background: var(--bg);
+}
+
+.topbar {
+  height: 66px;
+  padding: 0 42px;
+  border-color: var(--border);
+  background: var(--bg);
+}
+
+.breadcrumb {
+  gap: 11px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.breadcrumb b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.crumb-slash {
+  color: #999;
+}
+
+.phase-pill {
+  border-color: var(--border);
+  border-radius: 5px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.status-dot,
+.health-indicator.ready,
+.health-indicator,
+.health-indicator.error {
+  background: var(--muted);
+  box-shadow: none;
+}
+
+.icon-button {
+  color: var(--muted);
+}
+
+.theme-toggle {
+  height: 35px;
+  width: 35px;
+  border-color: var(--border);
+}
+
+.top-avatar {
+  background: #222;
+  color: #fff;
+}
+
+.page-content {
+  max-width: 1360px;
+  padding: 42px 46px 32px;
+}
+
+.welcome-row {
+  margin-bottom: 26px;
+}
+
+.welcome-row h1,
+.placeholder-page h1 {
+  font-size: clamp(30px, 3vw, 40px);
+  letter-spacing: -.04em;
+}
+
+.welcome-row h1 span,
+.placeholder-page h1 span,
+.course-planner-heading h1 span,
+.course-map-header h1 span,
+.course-empty h1 span,
+.course-assessment-header h1 span,
+.profile-heading h1 span,
+.wizard-heading h1 span,
+.roadmap-header h1 span,
+.progress-header h1 span,
+.admin-header h1 span,
+.rag-header h1 span {
+  color: var(--text);
+}
+
+.eyebrow,
+.section-eyebrow,
+.nav-caption {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: .1em;
+}
+
+.welcome-copy,
+.course-planner-heading p,
+.course-map-header p,
+.profile-heading p,
+.wizard-heading p,
+.roadmap-header p,
+.progress-header p,
+.admin-header p,
+.rag-header p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.panel,
+.metric-card {
+  border-color: var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.panel {
+  padding: 20px;
+}
+
+.panel h3 {
+  font-size: 17px;
+}
+
+.panel-intro {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.button {
+  min-height: 41px;
+  padding: 0 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.button:hover {
+  transform: none;
+}
+
+.button-primary {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--panel);
+  box-shadow: none;
+}
+
+.button-primary:hover {
+  background: var(--muted);
+  border-color: var(--muted);
+}
+
+.button-secondary,
+.button-quiet {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.button-outline {
+  border-color: var(--border);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.hero-card {
+  min-height: 215px;
+  border-color: var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+}
+
+.hero-card h2 {
+  font-size: 29px;
+}
+
+.hero-card h2 em,
+.hero-card p,
+.hero-kicker > span:first-child,
+.hero-footnote {
+  color: var(--text);
+}
+
+.hero-art,
+.hero-glow {
+  display: none;
+}
+
+.pilot-tag {
+  border-color: var(--border);
+  color: var(--muted);
+}
+
+.metric-card {
+  min-height: 104px;
+  padding: 16px;
+}
+
+.metric-icon,
+.metric-icon.orange,
+.metric-icon.blue,
+.metric-icon.violet,
+.metric-icon.mint,
+.readiness-icon,
+.focus-spark,
+.placeholder-mark,
+.course-chat-mark,
+.course-chat-icon,
+.course-destination-icon,
+.rag-assistant-mark,
+.rag-welcome-icon,
+.rag-message-icon,
+.profile-section-icon,
+.profile-section-icon.blue,
+.profile-section-icon.mint,
+.profile-section-icon.orange,
+.step-icon,
+.roadmap-empty-icon,
+.roadmap-history-icon,
+.completion-icon {
+  border-color: var(--border);
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.metric-head,
+.metric-foot,
+.skill-name-row b,
+.readiness-copy b {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.metric-value {
+  font-size: 25px;
+}
+
+.metric-value small,
+.metric-foot,
+.skills-footer,
+.readiness-copy p,
+.readiness-foot {
+  color: var(--muted);
+}
+
+.content-grid,
+.bottom-grid {
+  gap: 16px;
+}
+
+.skill-track,
+.course-progress-track,
+.course-result-track,
+.roadmap-progress-track,
+.skill-fill,
+.chart-bar {
+  background: var(--border);
+}
+
+.skill-fill.violet,
+.skill-fill.blue,
+.skill-fill.mint,
+.roadmap-progress-track i,
+.course-progress-track span,
+.course-result-track span,
+.chart-bar,
+.chart-bar.today {
+  background: var(--text);
+  opacity: 1;
+}
+
+.readiness-ring {
+  background: conic-gradient(var(--text) 0deg, var(--border) 0);
+}
+
+.readiness-ring::after {
+  background: var(--panel);
+}
+
+.ring-inner span,
+.readiness-lock,
+.focus-cta,
+.placeholder-status,
+.placeholder-mark {
+  color: var(--text);
+}
+
+.focus-number {
+  color: var(--faint);
+}
+
+.dashboard-footer,
+.skills-footer,
+.course-planner-note,
+.course-ranking-note,
+.progress-chart-note,
+.progress-footnote,
+.roadmap-method-note {
+  color: var(--muted);
+}
+
+.auth-page {
+  background: var(--bg);
+}
+
+.auth-brand {
+  color: var(--text);
+}
+
+.auth-brand .brand-dot {
+  color: var(--muted);
+}
+
+.auth-decoration {
+  display: none;
+}
+
+.auth-card,
+.wizard-card {
+  border-color: var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.auth-card {
+  width: min(100%, 480px);
+  padding: 38px;
+}
+
+.auth-card-kicker,
+.auth-switch a,
+.auth-footer span,
+.required-mark,
+.wizard-counter b,
+.wizard-step.current,
+.wizard-step.complete,
+.step-marker,
+.wizard-step.current .step-marker,
+.wizard-step.complete .step-marker,
+.day-option.selected span,
+.profile-skill em,
+.profile-tags span,
+.fact-with-icon svg {
+  color: var(--text);
+}
+
+.auth-card-kicker,
+.field-label,
+.auth-subtitle,
+.auth-switch,
+.auth-back,
+.field-help {
+  font-size: 13px;
+}
+
+.auth-card h1 {
+  font-size: 31px;
+}
+
+.auth-subtitle,
+.auth-switch,
+.auth-back,
+.field-help,
+.auth-footer {
+  color: var(--muted);
+}
+
+.auth-footer {
+  font-size: 12px;
+}
+
+.input-wrap,
+.form-input,
+.form-textarea,
+.roadmap-settings-form input,
+.roadmap-settings input,
+.roadmap-settings select,
+.roadmap-settings-form select {
+  border-color: var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.input-wrap:focus-within,
+.form-input:focus {
+  border-color: var(--text);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--text) 8%, transparent);
+}
+
+.wizard-progress {
+  gap: 8px;
+}
+
+.wizard-step {
+  border-color: var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.wizard-step.current {
+  border-color: var(--text);
+  background: var(--panel-soft);
+}
+
+.wizard-step.complete .step-marker,
+.wizard-step.current .step-marker,
+.day-option.selected span,
+.profile-completion {
+  border-color: var(--border);
+  background: var(--panel-soft);
+}
+
+.wizard-section-title h2,
+.profile-section-heading h2 {
+  font-size: 18px;
+}
+
+.wizard-section-title p,
+.profile-facts small,
+.preference-tiles small,
+.profile-section-heading small,
+.profile-save-note,
+.wizard-save-note {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.form-alert,
+.rag-error,
+.course-error,
+.roadmap-alert,
+.admin-alert,
+.validation-error {
+  border-color: #777;
+  background: var(--panel-soft);
+  color: var(--text);
+  font-size: 13px;
+}
+
+.rag-index-notice,
+.course-warning,
+.roadmap-notice,
+.copilot-action-notice {
+  border-color: var(--border);
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.course-planner-page,
+.course-map-page,
+.course-assessment-page {
+  max-width: 1160px;
+}
+
+.course-planner-heading {
+  max-width: 780px;
+  margin: 0 0 27px;
+}
+
+.course-planner-heading h1,
+.course-map-header h1,
+.course-empty h1,
+.course-assessment-header h1 {
+  font-size: clamp(32px, 3.2vw, 42px);
+  letter-spacing: -.04em;
+}
+
+.course-planner-heading p,
+.course-map-header p,
+.course-empty > p,
+.course-assessment-header > p {
+  font-size: 15px;
+}
+
+.course-chat-panel {
+  border-radius: 8px;
+}
+
+.course-chat-brand {
+  min-height: 74px;
+  padding: 16px 22px;
+  border-color: var(--border);
+}
+
+.course-chat-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+}
+
+.course-chat-brand b {
+  font-size: 15px;
+}
+
+.course-chat-brand small,
+.course-source-status {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.course-source-status > span,
+.course-source-status.is-ready > span {
+  background: #333;
+  box-shadow: none;
+}
+
+.course-chat-intro {
+  max-width: 900px;
+  margin: 0;
+  padding: 26px 24px 16px;
+  text-align: left;
+}
+
+.course-chat-icon {
+  display: none;
+}
+
+.course-chat-intro h2 {
+  margin-bottom: 8px;
+  font-size: 23px;
+}
+
+.course-chat-intro > p {
+  max-width: 700px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.course-goal-examples {
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.course-goal-examples button {
+  min-height: 72px;
+  padding: 13px;
+  border-color: var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.course-goal-examples button:hover {
+  border-color: #777;
+  color: var(--text);
+}
+
+.course-goal-form {
+  gap: 12px;
+  padding: 0 24px 20px;
+}
+
+.course-goal-form textarea {
+  min-height: 100px;
+  padding: 14px;
+  border-color: var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.course-goal-form textarea:focus {
+  border-color: var(--text);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--text) 8%, transparent);
+}
+
+.course-goal-form textarea::placeholder {
+  color: var(--faint);
+}
+
+.course-goal-form .button {
+  min-width: 190px;
+}
+
+.course-planner-note {
+  padding: 0 24px 20px;
+  font-size: 12px;
+}
+
+.course-destination,
+.course-ladder-panel,
+.course-ladder-card,
+.course-exam-question,
+.course-result-hero,
+.course-topic-results,
+.course-next-step,
+.course-answer-review {
+  border-color: var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.course-destination h2 {
+  font-size: 18px;
+}
+
+.course-destination p,
+.course-ladder-heading p,
+.course-ladder-heading > span,
+.course-map-legend,
+.course-ladder-summary,
+.course-ladder-meta,
+.course-ladder-syllabus ul,
+.course-ladder-resource-group h4,
+.course-muted,
+.course-ranking-note,
+.course-assessment-header > p,
+.course-exam-progress,
+.course-exam-submit p,
+.course-result-message p,
+.course-result-score span,
+.course-pass-mark,
+.course-topic-result span,
+.course-next-step > p,
+.course-review-head > span,
+.course-answer-explanation {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.course-ladder-panel {
+  padding: 24px;
+}
+
+.course-ladder-heading h2 {
+  font-size: 24px;
+}
+
+.course-ladder-heading > span {
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.course-map-legend {
+  gap: 18px;
+  font-size: 12px;
+}
+
+.course-map-legend .legend-done,
+.course-map-legend .legend-current,
+.course-map-legend .legend-locked {
+  background: #555;
+}
+
+.course-ladder-scroll {
+  border-radius: 7px;
+  background: var(--panel-soft);
+  scrollbar-color: var(--muted) var(--panel-soft);
+}
+
+.course-ladder-track::before {
+  background: linear-gradient(to bottom, var(--text) 0 var(--course-progress), var(--border) var(--course-progress) 100%);
+}
+
+.course-ladder-step::before,
+.course-ladder-step:nth-child(odd)::before,
+.course-ladder-step:nth-child(even)::before {
+  background: var(--muted);
+}
+
+.course-ladder-marker,
+.course-node-completed .course-ladder-marker,
+.course-node-locked .course-ladder-marker {
+  border-color: var(--muted);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: none;
+}
+
+.course-ladder-card {
+  padding: 18px;
+  background: var(--panel);
+}
+
+.course-ladder-step.is-selected .course-ladder-card,
+.course-ladder-card:hover,
+.course-node-completed .course-ladder-card,
+.course-node-locked .course-ladder-card {
+  border-color: var(--muted);
+  box-shadow: none;
+}
+
+.course-ladder-status,
+.course-ladder-status-completed,
+.course-ladder-status-locked,
+.course-ladder-score {
+  border-color: var(--border);
+  border-radius: 4px;
+  background: var(--panel-soft);
+  color: var(--text);
+  font-size: 11px;
+}
+
+.course-ladder-card h3 {
+  margin-top: 12px;
+  font-size: 20px;
+}
+
+.course-ladder-title:hover,
+.course-ladder-title:focus-visible {
+  color: var(--text);
+}
+
+.course-ladder-summary {
+  font-size: 14px;
+}
+
+.course-ladder-meta {
+  gap: 12px;
+  font-size: 12px;
+}
+
+.course-ladder-outcome,
+.course-stage-passed {
+  border-color: var(--border);
+  border-radius: 6px;
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.course-ladder-outcome > span,
+.course-ladder-outcome b {
+  color: var(--text);
+}
+
+.course-ladder-outcome > span {
+  font-size: 13px;
+}
+
+.course-ladder-outcome b {
+  font-size: 11px;
+}
+
+.course-ladder-syllabus {
+  border-color: var(--border);
+}
+
+.course-ladder-syllabus h4,
+.course-ladder-resource-group h4 {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.course-ladder-syllabus ul {
+  font-size: 13px;
+}
+
+.course-topic-tags span {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.course-resource-list > a,
+.course-video-list > a {
+  border-color: var(--border);
+  border-radius: 5px;
+  background: var(--panel);
+}
+
+.course-resource-list > a:hover,
+.course-video-list > a:hover {
+  border-color: #777;
+}
+
+.course-resource-list b,
+.course-video-list b {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.course-resource-list small,
+.course-video-list small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.course-video-list img {
+  filter: grayscale(1);
+}
+
+.course-exam-button {
+  border-radius: 6px;
+}
+
+.course-stage-passed {
+  font-size: 13px;
+}
+
+.course-exam-question h2,
+.course-result-message h2,
+.course-topic-results h2,
+.course-next-step h2,
+.course-answer-review h2 {
+  font-size: 19px;
+}
+
+.course-exam-question-top,
+.course-exam-question-top span + span,
+.course-exam-options label,
+.course-exam-options label > b,
+.course-review-options > div,
+.course-review-head > b {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.course-exam-options label,
+.course-review-options > div {
+  border-radius: 5px;
+}
+
+.course-exam-options label.is-selected,
+.course-review-options > div.option-answer-correct,
+.course-review-options > div.option-answer-wrong {
+  border-color: #777;
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.course-exam-options label > span,
+.course-review-options > div > span {
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.course-result-score,
+.result-retry .course-result-score {
+  background: conic-gradient(var(--text) 0deg, var(--border) 360deg);
+}
+
+.course-weak-topics,
+.course-strong-topics,
+.answer-correct .course-review-head > b,
+.course-review-options > div > b,
+.course-review-options > div > small,
+.course-review-options > div.option-answer-correct {
+  color: var(--text);
+}
+
+.rag-chat,
+.rag-chat-heading,
+.rag-messages,
+.rag-question-form {
+  border-color: var(--border);
+  background: var(--panel);
+}
+
+.rag-chat-heading {
+  min-height: 72px;
+}
+
+.rag-chat-heading b {
+  font-size: 15px;
+}
+
+.rag-chat-heading small,
+.rag-welcome > p,
+.rag-message-body > p,
+.rag-loading,
+.rag-disclaimer {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.rag-welcome h2 {
+  font-size: 22px;
+}
+
+.rag-suggestions button {
+  border-color: var(--border);
+  border-radius: 5px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 13px;
+}
+
+.rag-suggestions button:hover {
+  border-color: #777;
+  color: var(--text);
+}
+
+.rag-message-user .rag-message-body {
+  border-radius: 7px;
+  background: var(--panel-soft);
+}
+
+.rag-citations > b,
+.rag-citation > a,
+.rag-citation small,
+.rag-citation small a {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.rag-question-form textarea {
+  min-height: 54px;
+  border-radius: 5px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.copilot-action-notice {
+  border-color: var(--border);
+}
+
+.copilot-action-notice svg {
+  color: var(--text);
+}
+
+.roadmap-summary-card,
+.roadmap-chart-panel,
+.roadmap-settings,
+.roadmap-phase,
+.roadmap-history,
+.roadmap-history-row,
+.progress-stat,
+.progress-chart-card,
+.progress-list,
+.admin-accounts,
+.admin-record,
+.admin-stat,
+.assessment-dashboard,
+.assessment-card,
+.gap-chart-panel,
+.comparison-chart-panel,
+.comparison-result-card {
+  border-color: var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.roadmap-section-heading h2,
+.progress-chart-card h2,
+.progress-list h2,
+.admin-panel-heading h2,
+.admin-section-heading h3 {
+  font-size: 20px;
+}
+
+.roadmap-summary-card > span,
+.roadmap-summary-card > small,
+.roadmap-settings label,
+.roadmap-settings > small,
+.roadmap-module-main small,
+.roadmap-module-target,
+.roadmap-detail-columns > div > p,
+.roadmap-detail-columns details,
+.roadmap-history-row small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.roadmap-summary-card > strong {
+  font-size: 28px;
+}
+
+.roadmap-phase-number,
+.roadmap-module-check,
+.roadmap-history-icon,
+.roadmap-checkpoint {
+  border-color: var(--border);
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.roadmap-phase-header h3 {
+  font-size: 17px;
+}
+
+.roadmap-phase-header p,
+.roadmap-module-main b,
+.roadmap-module-detail > p,
+.roadmap-checkpoint b,
+.roadmap-checkpoint small,
+.roadmap-progress-edit label {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.roadmap-module-title,
+.roadmap-history-row {
+  color: var(--text);
+}
+
+.roadmap-progress-edit input {
+  accent-color: var(--text);
+}
+
+.roadmap-advisory,
+.roadmap-alert,
+.roadmap-notice,
+.course-warning,
+.course-error {
+  color: var(--text);
+}
+
+.progress-stat > small,
+.progress-stat > em,
+.progress-chart-note,
+.progress-empty,
+.progress-state,
+.progress-row > span small,
+.progress-row > small,
+.admin-stat small,
+.admin-stat em,
+.admin-empty,
+.admin-state,
+.admin-panel-heading p,
+.admin-account-info small,
+.admin-account-summary small,
+.admin-record-summary small,
+.admin-assessment-top small,
+.admin-path small,
+.admin-gap small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.progress-stat > b,
+.admin-stat > b {
+  font-size: 28px;
+}
+
+.admin-account.selected,
+.admin-record-summary > div {
+  background: var(--panel-soft);
+}
+
+.admin-role-badge,
+.admin-mode,
+.admin-mode.practice {
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.admin-denied svg,
+.admin-stat svg,
+.progress-stat svg {
+  color: var(--text);
+}
+
+.admin-gap > span {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.admin-alert {
+  color: var(--text);
+}
+
+.layout-error {
+  border-color: var(--border);
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.signout-button {
+  border-color: var(--border);
+  border-radius: 5px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 12px;
+}
+
+.topbar-actions {
+  gap: 12px;
+}
+
+.signout-button:hover {
+  border-color: #777;
+  color: var(--text);
+}
+
+.assessment-mode-choice input {
+  accent-color: var(--text);
+}
+
+.practice-tag {
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.roadmap-module.is-complete .roadmap-module-check {
+  border-color: var(--border);
+  background: var(--panel-soft);
+  color: var(--text);
+}
+
+.roadmap-detail-columns > div > p svg,
+.roadmap-checkpoint svg,
+.rag-message-user .rag-message-icon {
+  color: var(--text);
+}
+
+.rag-message-user .rag-message-icon {
+  background: var(--panel-soft);
+}
+
+.rag-question-form textarea:focus {
+  border-color: var(--text);
+}
+
+@media (max-width: 1100px) {
+  .page-content {
+    padding: 34px 28px 26px;
+  }
+}
+
+@media (max-width: 820px) {
+  .main-area {
+    margin-left: 0;
+  }
+
+  .page-content {
+    padding: 30px 24px 24px;
+  }
+}
+
+@media (max-width: 620px) {
+  .topbar {
+    padding: 0 16px;
+  }
+
+  .page-content {
+    padding: 25px 16px 22px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  .course-ladder-panel {
+    padding: 16px;
+  }
+
+  .course-chat-intro {
+    padding: 22px 16px 14px;
+  }
+
+  .course-goal-form {
+    padding: 0 16px 16px;
+  }
+
+  .course-planner-note {
+    padding: 0 16px 16px;
+  }
+
+  .course-goal-examples {
+    grid-template-columns: 1fr;
+  }
+
+  .course-goal-examples button {
+    min-height: 54px;
+  }
+
+  .course-goal-form .button {
+    width: 100%;
+  }
+
+  .course-ladder-heading {
+    align-items: flex-start;
+  }
+
+  .course-ladder-heading h2 {
+    font-size: 21px;
+  }
+
+  .course-ladder-card h3 {
+    font-size: 18px;
+  }
+
+  .auth-card {
+    padding: 26px 22px;
+  }
+}
+
+.course-stage-pdf {
+  margin-top: 10px;
+}
+
+.course-coding-question,
+.course-coding-review,
+.course-coach {
+  margin-top: 14px;
+}
+
+.course-coding-question,
+.course-coding-review {
+  display: grid;
+  gap: 12px;
+}
+
+.course-coding-question-heading,
+.course-coding-review-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.course-coding-question-heading > svg,
+.course-coding-review-heading > svg,
+.course-coach h2 svg {
+  color: var(--text);
+}
+
+.course-coding-question h2,
+.course-coding-review h2,
+.course-coach h2 {
+  margin: 4px 0 0;
+  font-size: 19px;
+}
+
+.course-coding-question > p,
+.course-coding-review > p,
+.course-coach-intro {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.course-coding-question h3 {
+  margin: 2px 0 -7px;
+  font-size: 14px;
+}
+
+.course-coding-question ul,
+.course-coding-feedback-grid ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.course-coding-question > label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.course-coding-question textarea,
+.course-coach-form textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text);
+  padding: 12px;
+  font: 13px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.course-coding-question textarea:focus,
+.course-coach-form textarea:focus {
+  border-color: var(--text);
+  outline: 2px solid color-mix(in srgb, var(--text) 10%, transparent);
+}
+
+.course-coding-question > small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.course-coding-review-heading > div {
+  flex: 1;
+}
+
+.course-coding-feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.course-coding-feedback-grid > div {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+}
+
+.course-coding-feedback-grid b,
+.course-coding-feedback-grid p {
+  font-size: 13px;
+}
+
+.course-coding-feedback-grid p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.course-coding-submission {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.course-coding-submission pre {
+  max-height: 360px;
+  overflow: auto;
+  padding: 12px;
+  border-radius: 6px;
+  background: var(--panel-soft);
+  color: var(--text);
+  font: 12px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.course-coach h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.course-coach-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.course-coach-prompts button {
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--panel);
+  color: var(--text);
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.course-coach-prompts button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.course-coach-messages {
+  display: grid;
+  gap: 10px;
+  max-height: 430px;
+  overflow: auto;
+  margin-top: 14px;
+}
+
+.course-coach-empty,
+.course-coach-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.course-coach-message {
+  max-width: 90%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.course-coach-user {
+  justify-self: end;
+  background: var(--panel-soft);
+}
+
+.course-coach-message p {
+  margin: 0;
+  color: var(--text);
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+
+.course-coach-sources {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0 0;
+  padding: 9px 0 0;
+  border-top: 1px solid var(--border);
+  list-style: none;
+}
+
+.course-coach-sources li {
+  display: grid;
+  gap: 2px;
+}
+
+.course-coach-sources a {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.course-coach-sources small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.course-coach-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.course-coach-form textarea {
+  min-height: 48px;
+  max-height: 140px;
+  font-family: inherit;
+}
+
+.course-coach-form .button {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 620px) {
+  .course-coding-feedback-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-coach-message {
+    max-width: 100%;
+  }
+
+  .course-coach-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .course-coach-form .button {
+    width: 100%;
+  }
+}
